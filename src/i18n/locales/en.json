@@ -418,9 +418,9 @@
   "cheatsheet.phase.0.points.3": "Out-of-scope: force the interviewer to commit",
   "cheatsheet.phase.1.title": "Capacity Estimation",
   "cheatsheet.phase.1.duration": "3–5 min",
-  "cheatsheet.phase.1.points.0": "DAU × requests/user = QPS",
-  "cheatsheet.phase.1.points.1": "QPS × payload = bandwidth",
-  "cheatsheet.phase.1.points.2": "QPS × seconds × retention = storage",
+  "cheatsheet.phase.1.points.0": "DAU × requests per user per day ÷ 86,400 = average QPS",
+  "cheatsheet.phase.1.points.1": "QPS × bytes/request = bytes/s",
+  "cheatsheet.phase.1.points.2": "Writes/s × bytes/write × retention in seconds = stored bytes",
   "cheatsheet.phase.1.points.3": "Cache ≈ 20% of hot data",
   "cheatsheet.phase.2.title": "API / Data Model",
   "cheatsheet.phase.2.duration": "5 min",
@@ -498,6 +498,6 @@
   "cheatsheet.juniorMistake.2.body": "The answer is never the component; it's the trade-off. Name the property you need (single-digit-ms reads, TTL invalidation, horizontal scale) and why that component provides it.",
   "cheatsheet.onePageTitle": "The One-Page Cheat Sheet",
   "cheatsheet.onePageSubtitle": "The distillation. Read it the night before, glance at it before the deep dive.",
-  "cheatsheet.onePageBlock": "REQUIREMENTS       (5 min — force scope)\n  • Functional: \"What does it DO?\"\n  • Non-functional: latency, QPS, consistency, availability\n  • Scale: DAU, data volume, read:write ratio\n\nCAPACITY ESTIMATION  (3–5 min — build credibility)\n  • DAU × requests/user = QPS\n  • QPS × avg payload = bandwidth\n  • QPS × seconds × retention = storage\n  • Cache ≈ 20% of hot data\n\nHIGH-LEVEL DESIGN    (10 min — boxes + arrows)\n  Client → LB → API GW → Services → DB + Cache + Queue\n          CDN → Static Assets\n          WebSocket / SSE for real-time\n\nDATA MODEL           (5 min)\n  • Entities + relationships\n  • SQL for relational + transactions\n  • NoSQL for scale + known access patterns\n  • Denormalize when read-heavy\n\nDEEP DIVE            (15 min — pick ONE component)\n  • Walk through a user action end-to-end\n  • Name specific tech (Kafka, Redis, Postgres)\n  • Justify every choice with a trade-off\n\nSCALE & BOTTLENECKS  (10 min — senior signal)\n  • \"What breaks at 10x traffic?\"\n  • Sharding strategy\n  • Replication + consistency\n  • Rate limiting + backpressure\n\nCLOSING              (2 min)\n  • Recap the key trade-offs\n  • Mention what you'd do with more time\n  • Acknowledge what you're NOT optimizing for",
+  "cheatsheet.onePageBlock": "REQUIREMENTS       (5 min — force scope)\n  • Functional: \"What does it DO?\"\n  • Non-functional: latency, QPS, consistency, availability\n  • Scale: DAU, data volume, read:write ratio\n\nCAPACITY ESTIMATION  (3–5 min — build credibility)\n  • DAU × requests per user per day ÷ 86,400 = average QPS\n  • QPS × average bytes/request = bytes/s\n  • Writes/s × bytes/write × retention in seconds = stored bytes\n  • Cache ≈ 20% of hot data\n\nHIGH-LEVEL DESIGN    (10 min — boxes + arrows)\n  Client → LB → API GW → Services → DB + Cache + Queue\n          CDN → Static Assets\n          WebSocket / SSE for real-time\n\nDATA MODEL           (5 min)\n  • Entities + relationships\n  • SQL for relational + transactions\n  • NoSQL for scale + known access patterns\n  • Denormalize when read-heavy\n\nDEEP DIVE            (15 min — pick ONE component)\n  • Walk through a user action end-to-end\n  • Name specific tech (Kafka, Redis, Postgres)\n  • Justify every choice with a trade-off\n\nSCALE & BOTTLENECKS  (10 min — senior signal)\n  • \"What breaks at 10x traffic?\"\n  • Sharding strategy\n  • Replication + consistency\n  • Rate limiting + backpressure\n\nCLOSING              (2 min)\n  • Recap the key trade-offs\n  • Mention what you'd do with more time\n  • Acknowledge what you're NOT optimizing for",
   "cheatsheet.printButton": "Print this page"
 }

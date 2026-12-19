@@ -1,3 +1,4 @@
+import { LanguageLink } from './LanguageLink';
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useGameState } from "../../hooks/useGameState";
@@ -71,7 +72,7 @@ function GearIcon() {
 }
 
 export function Header() {
-  const { rank, completedCases, toggleGuide, guideOpen, locale, setLocale } =
+  const { rank, completedCases, toggleGuide, guideOpen } =
     useGameState();
   const { t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -114,13 +115,7 @@ export function Header() {
             {completedCases}/33 {t("header.cases")}
           </span>
         </div>
-        <button
-          onClick={() => setLocale(locale === "en" ? "pt-BR" : "en")}
-          aria-label={locale === "en" ? t("header.localeToggle.toPt") : t("header.localeToggle.toEn")}
-          className="text-xs font-mono text-noir-400 hover:text-amber-400 transition-colors px-1.5 py-0.5 rounded border border-noir-600/40 hover:border-amber-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500/60"
-        >
-          {locale === "en" ? "PT" : "EN"}
-        </button>
+        <LanguageLink className="text-xs font-mono text-noir-400 hover:text-amber-400 transition-colors px-1.5 py-0.5 rounded border border-noir-600/40 hover:border-amber-500/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500/60" />
         <Link to="/daily">
           <Button variant="ghost" className="text-xs font-mono">
             {t("header.daily")}

@@ -1,7 +1,7 @@
 import { renderToString } from 'react-dom/server';
 import { MemoryRouter } from 'react-router-dom';
 import { GameRoutes } from './App';
-import { useGameState } from './hooks/useGameState';
+import { PageLocale } from './i18n/useTranslation';
 import { locales, localizedPath, origin, routesFor } from './publicRoutes';
 import type { Locale } from './i18n';
 
@@ -13,9 +13,9 @@ interface CasePreview {
 }
 
 export function renderPublicPage(path: string, locale: Locale, incident?: CasePreview) {
-  useGameState.setState({ locale });
   return renderToString(
-    <MemoryRouter initialEntries={[localizedPath(path, locale)]} basename={locale === 'pt-BR' ? '/pt-br' : undefined}>
+    <PageLocale.Provider value={locale}>
+      <MemoryRouter initialEntries={[localizedPath(path, locale)]} basename={locale === 'pt-BR' ? '/pt-br' : undefined}>
       <GameRoutes casePreview={incident && (
         <article className="mx-auto max-w-3xl p-6">
           <h1 className="font-display text-4xl text-white">{incident.title}</h1>
@@ -23,6 +23,7 @@ export function renderPublicPage(path: string, locale: Locale, incident?: CasePr
           <p className="mt-4 text-amber-300">{incident.brief.objective}</p>
         </article>
       )} />
-    </MemoryRouter>,
+      </MemoryRouter>
+    </PageLocale.Provider>,
   );
 }

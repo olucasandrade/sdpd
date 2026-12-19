@@ -1,7 +1,10 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect, type ReactNode } from 'react';
+import { createBrowserHistory } from '@remix-run/router';
+import { Router, Routes, Route, useLocation } from 'react-router-dom';
+import { useEffect, useLayoutEffect, useState, type ReactNode } from 'react';
 import { useTranslation } from './i18n';
-import { origin, locales, localizedPath, routesFor } from './publicRoutes';
+import { NavigateToLocale, PageLocale } from './i18n/useTranslation';
+import { useGameState } from './hooks/useGameState';
+import { localeFromPath, origin, locales, localizedPath, routesFor } from './publicRoutes';
 import { MotionConfig } from 'framer-motion';
 import { GameLayout } from './components/layout/GameLayout';
 import { HomePage } from './pages/HomePage';
@@ -56,6 +59,33 @@ export function GameRoutes({ casePreview }: { casePreview?: ReactNode }) {
   );
 }
 
-export default function App({ basename }: { basename?: string }) {
-  return <BrowserRouter basename={basename}><GameRoutes /></BrowserRouter>;
+export default function App() {
+  const [history] = useState(() => createBrowserHistory({ v5Compat: true }));
+  const [{ action, location }, setNavigation] = useState(() => ({
+    action: history.action,
+    location: history.location,
+  }));
+  useLayoutEffect(() => history.listen(setNavigation), [history]);
+
+  // Update the base and location from one history event so back/forward preserves the route.
+  const locale = localeFromPath(location.pathname);
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    useGameState.getState().setLocale(locale);
+  }, [locale]);
+
+  return (
+    <PageLocale.Provider value={locale}>
+      <NavigateToLocale.Provider value={history.push}>
+        <Router
+          basename={locale === 'pt-BR' ? '/pt-br' : undefined}
+          location={location}
+          navigationType={action}
+          navigator={history}
+        >
+          <GameRoutes />
+        </Router>
+      </NavigateToLocale.Provider>
+    </PageLocale.Provider>
+  );
 }

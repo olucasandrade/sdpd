@@ -29,6 +29,10 @@ const pageCopy = {
   },
 };
 
+export function localeFromPath(path: string): Locale {
+  return /^\/pt-br(?:\/|$)/.test(path) ? 'pt-BR' : 'en';
+}
+
 export function localizedPath(path: string, locale: Locale): string {
   return locale === 'pt-BR' ? '/pt-br' + (path === '/' ? '' : path) : path;
 }

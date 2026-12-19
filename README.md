@@ -1,5 +1,7 @@
 # SDPD — Systems Design Police Department 🔍
 
+[Play the first case](https://sdpd.live/case/case-01) · [Try the chaos simulator](https://sdpd.live/chaos) · [Read the interview cheat sheet](https://sdpd.live/cheatsheet) · [Jogue em português](https://sdpd.live/pt-br)
+
 > **An interactive educational game for mastering distributed systems design through detective-style problem-solving**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

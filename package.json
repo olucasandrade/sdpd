@@ -14,7 +14,7 @@
     "predev": "node scripts/generate-case-index.mjs",
     "dev": "vite",
     "prebuild": "node scripts/generate-case-index.mjs",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && vite build --ssr src/renderPublicPage.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest run"
@@ -24,6 +24,7 @@
     "@fontsource/bebas-neue": "^5.2.7",
     "@fontsource/dm-sans": "^5.2.8",
     "@fontsource/space-mono": "^5.2.9",
+    "@remix-run/router": "1.23.2",
     "@supabase/supabase-js": "^2.109.0",
     "@xyflow/react": "^12.10.0",
     "framer-motion": "^12.34.0",

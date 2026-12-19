@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
+import { localeFromPath, localizedPath } from '../publicRoutes';
 import type { Profile } from '../types/account';
 
 interface CloudAuthState {
@@ -89,7 +90,7 @@ export function useCloudAuth() {
     if (!supabase) return;
     await supabase.auth.signInWithOAuth({
       provider: 'github',
-      options: { redirectTo: window.location.origin },
+      options: { redirectTo: window.location.origin + localizedPath('/', localeFromPath(window.location.pathname)) },
     });
   }, []);
 

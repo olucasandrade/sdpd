@@ -3,6 +3,10 @@
 > A free, open-source interactive platform for learning distributed systems design through detective cases, architecture challenges, chaos simulations, daily drills, and mock interviews.
 
 - [Start learning](https://sdpd.live/)
+- [Play the first case](https://sdpd.live/case/case-01)
+- [Chaos simulator](https://sdpd.live/chaos)
+- [System design interview cheat sheet](https://sdpd.live/cheatsheet)
+- [Jogue em português](https://sdpd.live/pt-br)
 - [Source code](https://github.com/olucasandrade/sdpd)
 
 Available in English and Portuguese. JavaScript is required for interactive exercises. Accounts are optional.

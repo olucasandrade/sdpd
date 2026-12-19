@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Case } from '../types/case';
 import type { Concept } from '../types/game';
-import { useGameState } from './useGameState';
+import { usePageLocale } from '../i18n/useTranslation';
 
 // Lightweight per-case metadata, generated at build/dev time by
 // scripts/generate-case-index.mjs (see "predev"/"prebuild" npm scripts).
@@ -47,7 +47,7 @@ function findLoader(locale: string, caseId: string) {
 }
 
 export function useCase(caseId: string | undefined): { caseData: Case | null; loading: boolean } {
-  const locale = useGameState((s) => s.locale);
+  const locale = usePageLocale();
   const [caseData, setCaseData] = useState<Case | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -67,7 +67,6 @@ export function useCase(caseId: string | undefined): { caseData: Case | null; lo
 
     let cancelled = false;
     setLoading(true);
-    setCaseData(null);
 
     loader()
       .then((mod) => {
@@ -88,15 +87,17 @@ export function useCase(caseId: string | undefined): { caseData: Case | null; lo
     };
   }, [caseId, locale]);
 
-  return { caseData, loading };
+  // Keep the same case mounted while its translation loads so an active exercise keeps its answers.
+  const currentCase = caseData?.id === caseId ? caseData : null;
+  return { caseData: currentCase, loading: loading && !currentCase };
 }
 
 export function useAllCases(): CaseIndexEntry[] {
-  const locale = useGameState((s) => s.locale);
+  const locale = usePageLocale();
   return caseIndexByLocale[locale] ?? caseIndexByLocale.en;
 }
 
 export function useConcepts(): Concept[] {
-  const locale = useGameState((s) => s.locale);
+  const locale = usePageLocale();
   return conceptsByLocale[locale] ?? (conceptsEn as Concept[]);
 }

@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useHref, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { useAllCases, useConcepts } from "../hooks/useCase";
 import { useGameState } from "../hooks/useGameState";
@@ -11,6 +11,7 @@ import { loadDrillState } from "../utils/localDrillStore";
 
 export function HomePage() {
   const navigate = useNavigate();
+  const caseBase = useHref("/case/");
   const cases = useAllCases();
   const concepts = useConcepts();
   const { progress, isCaseUnlocked, completedCases, rank, currentCaseId } = useGameState();
@@ -181,9 +182,9 @@ export function HomePage() {
                   {t("chaos.sectionSubtitle")}
                 </p>
               </div>
-              <Button onClick={() => navigate("/chaos")} className="self-start md:self-center">
+              <Link to="/chaos" className="self-start md:self-center text-amber-300 underline">
                 {t("chaos.sectionCta")}
-              </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -204,9 +205,9 @@ export function HomePage() {
                   {t("cheatsheet.sectionSubtitle")}
                 </p>
               </div>
-              <Button onClick={() => navigate("/cheatsheet")} className="self-start md:self-center">
+              <Link to="/cheatsheet" className="self-start md:self-center text-amber-300 underline">
                 {t("cheatsheet.sectionCta")}
-              </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -257,10 +258,10 @@ export function HomePage() {
                       : t("a11y.caseCard.locked");
 
                   return (
-                    <motion.button
+                    <motion.a
                       key={c.id}
-                      type="button"
-                      disabled={!unlocked}
+                      href={unlocked ? caseBase + c.id : undefined}
+                      aria-disabled={!unlocked || undefined}
                       whileHover={
                         unlocked
                           ? { x: 4, transition: { duration: 0.15 } }
@@ -274,7 +275,11 @@ export function HomePage() {
                             ? "border-noir-600/30 bg-noir-800/30 hover:border-amber-500/20 hover:bg-noir-700/30 cursor-pointer"
                             : "border-noir-700/20 bg-noir-800/10 opacity-35 cursor-not-allowed"
                       }`}
-                      onClick={() => unlocked && navigate(`/case/${c.id}`)}
+                      onClick={(event) => {
+                        if (!unlocked || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                        event.preventDefault();
+                        navigate(`/case/${c.id}`);
+                      }}
                     >
                       {/* Number */}
                       <div
@@ -339,7 +344,7 @@ export function HomePage() {
                           </span>
                         )}
                       </div>
-                    </motion.button>
+                    </motion.a>
                   );
                 })}
               </div>

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef } from 'react';
+import { useMemo, useRef } from 'react';
 import { useTranslation } from '../i18n';
 
 function getArrayKeys(prefix: string, t: (key: string) => string): string[] {
@@ -84,12 +84,6 @@ export function CheatsheetPage() {
   const { t } = useTranslation();
   const printRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => {
-    document.title = `${t('cheatsheet.title')} — SDPD`;
-    return () => {
-      document.title = 'SDPD — Systems Design Police Department';
-    };
-  }, [t]);
 
   const phaseIndices = useMemo(() => [0, 1, 2, 3, 4, 5, 6], []);
   const conceptIndices = useMemo(() => [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], []);

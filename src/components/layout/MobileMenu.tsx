@@ -1,3 +1,4 @@
+import { LanguageLink } from './LanguageLink';
 import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
@@ -17,7 +18,7 @@ interface MobileMenuProps {
 }
 
 export function MobileMenu({ open, onClose }: MobileMenuProps) {
-  const { locale, setLocale, toggleGuide, guideOpen } = useGameState();
+  const { toggleGuide, guideOpen } = useGameState();
   const { t } = useTranslation();
   const notebookCards = useNotebook((s) => s.cards);
   const dueCount = notebookCards.filter((c) => !c.retired && isDue(c.dueDate, getUtcDateString())).length;
@@ -30,6 +31,8 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
+
+  if (typeof document === 'undefined') return null;
 
   return createPortal(
     <AnimatePresence>
@@ -65,12 +68,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
             <CaseList onNavigate={onClose} />
 
             <div className="p-3 border-t border-noir-600/50 flex flex-col gap-2">
-              <button
-                onClick={() => setLocale(locale === 'en' ? 'pt-BR' : 'en')}
-                className="text-xs font-mono text-noir-300 hover:text-amber-400 transition-colors px-3 min-h-11 rounded border border-noir-600/40 hover:border-amber-500/30 text-left flex items-center"
-              >
-                {locale === 'en' ? 'PT-BR' : 'EN'}
-              </button>
+              <LanguageLink className="text-xs font-mono text-noir-300 hover:text-amber-400 transition-colors px-3 min-h-11 rounded border border-noir-600/40 hover:border-amber-500/30 text-left flex items-center" />
               <Link
                 to="/daily"
                 onClick={onClose}

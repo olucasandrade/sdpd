@@ -9,7 +9,9 @@ const template = readFileSync('dist/index.html', 'utf8').replace(
 );
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const previewUrl = process.env.CF_PAGES_URL;
-const imageOrigin = process.env.CF_PAGES_BRANCH !== 'main'
+// Only non-production Pages branches should advertise a pages.dev image.
+const pagesBranch = process.env.CF_PAGES_BRANCH;
+const imageOrigin = pagesBranch && pagesBranch !== 'master'
   && /^https:\/\/[a-z0-9-]+\.sdpd\.pages\.dev$/.test(previewUrl ?? '')
   ? previewUrl
   : origin;

@@ -1,306 +1,306 @@
 {
   "en-home": {
-    "path": "/share/en-home.1a4f60a5eb35.png",
+    "path": "/share/en-home.6c720ed28fe4.png",
     "alt": "Investigate a system outage · 33 distributed-systems cases"
   },
   "en-chaos": {
-    "path": "/share/en-chaos.9f997328f9b8.png",
+    "path": "/share/en-chaos.a8d5dfe2b4b0.png",
     "alt": "Chaos simulator · Inject faults and test recovery"
   },
   "en-cheatsheet": {
-    "path": "/share/en-cheatsheet.9475c94a9440.png",
+    "path": "/share/en-cheatsheet.63624044e927.png",
     "alt": "System design cheat sheet · Practice for your interview"
   },
   "en-daily": {
-    "path": "/share/en-daily.f84b2b61f94d.png",
+    "path": "/share/en-daily.617e37f204de.png",
     "alt": "Daily Drill · One case a day. What is your diagnosis?"
   },
   "en-notebook": {
-    "path": "/share/en-notebook.0dbc001b49bd.png",
+    "path": "/share/en-notebook.1c0234063fe0.png",
     "alt": "Detective’s Notebook · Review system design concepts"
   },
   "en-case-01": {
-    "path": "/share/en-case-01.5b0347ee2250.png",
+    "path": "/share/en-case-01.ca8bd311705e.png",
     "alt": "Records offline · What is your diagnosis?"
   },
   "en-case-02": {
-    "path": "/share/en-case-02.19ce636f852e.png",
+    "path": "/share/en-case-02.4814a1beb8e1.png",
     "alt": "Dismissed warrant used · What is your diagnosis?"
   },
   "en-case-03": {
-    "path": "/share/en-case-03.e02628ec4f42.png",
+    "path": "/share/en-case-03.1b710f0c7cad.png",
     "alt": "Photos disappear · What is your diagnosis?"
   },
   "en-case-04": {
-    "path": "/share/en-case-04.a1c3dcaa6005.png",
+    "path": "/share/en-case-04.7f56a62315a5.png",
     "alt": "Precincts disagree · What is your diagnosis?"
   },
   "en-case-05": {
-    "path": "/share/en-case-05.a2a5ed2ef92d.png",
+    "path": "/share/en-case-05.530915c85d8e.png",
     "alt": "Evidence room won’t lock · What is your diagnosis?"
   },
   "en-case-06": {
-    "path": "/share/en-case-06.3c971594f41b.png",
+    "path": "/share/en-case-06.84c490003e29.png",
     "alt": "Conflicting assignments · What is your diagnosis?"
   },
   "en-case-07": {
-    "path": "/share/en-case-07.5e55b20f6ca4.png",
+    "path": "/share/en-case-07.409f10e52bff.png",
     "alt": "Impossible timestamps · What is your diagnosis?"
   },
   "en-case-08": {
-    "path": "/share/en-case-08.6208cd1e7582.png",
+    "path": "/share/en-case-08.3171b0d2f118.png",
     "alt": "Conflicting forensic reports · What is your diagnosis?"
   },
   "en-case-09": {
-    "path": "/share/en-case-09.663ff1ff7ebd.png",
+    "path": "/share/en-case-09.1e5dc60989af.png",
     "alt": "Emergency calls stall · What is your diagnosis?"
   },
   "en-case-10": {
-    "path": "/share/en-case-10.815d1db8c34c.png",
+    "path": "/share/en-case-10.edf2793d839d.png",
     "alt": "Database overwhelmed · What is your diagnosis?"
   },
   "en-case-11": {
-    "path": "/share/en-case-11.2f0c50cb6ad4.png",
+    "path": "/share/en-case-11.17eae08d296f.png",
     "alt": "One data partition stalls · What is your diagnosis?"
   },
   "en-case-12": {
-    "path": "/share/en-case-12.39a026abf810.png",
+    "path": "/share/en-case-12.f56f92c093f1.png",
     "alt": "Analytics slows down · What is your diagnosis?"
   },
   "en-case-13": {
-    "path": "/share/en-case-13.1a160e6b8029.png",
+    "path": "/share/en-case-13.d7e51ea545f2.png",
     "alt": "Officer sessions vanish · What is your diagnosis?"
   },
   "en-case-14": {
-    "path": "/share/en-case-14.1b80a8c5882c.png",
+    "path": "/share/en-case-14.9f3bafb6b123.png",
     "alt": "Deleted record reappears · What is your diagnosis?"
   },
   "en-case-15": {
-    "path": "/share/en-case-15.a35dbccad525.png",
+    "path": "/share/en-case-15.41e8aee3f3d0.png",
     "alt": "Database traffic spikes · What is your diagnosis?"
   },
   "en-case-16": {
-    "path": "/share/en-case-16.cff6197c67e3.png",
+    "path": "/share/en-case-16.3188f05bf534.png",
     "alt": "Requests pile up · What is your diagnosis?"
   },
   "en-case-17": {
-    "path": "/share/en-case-17.28a271cbca33.png",
+    "path": "/share/en-case-17.5b3888d58d2d.png",
     "alt": "Old wanted list remains · What is your diagnosis?"
   },
   "en-case-18": {
-    "path": "/share/en-case-18.77761aba1cf5.png",
+    "path": "/share/en-case-18.e33c6be17ac7.png",
     "alt": "Dispatch calls go missing · What is your diagnosis?"
   },
   "en-case-19": {
-    "path": "/share/en-case-19.4b02a079d234.png",
+    "path": "/share/en-case-19.337dc9700322.png",
     "alt": "Warrant processed twice · What is your diagnosis?"
   },
   "en-case-20": {
-    "path": "/share/en-case-20.6b30d193ca10.png",
+    "path": "/share/en-case-20.6b7274545380.png",
     "alt": "Dispatch backlog grows · What is your diagnosis?"
   },
   "en-case-21": {
-    "path": "/share/en-case-21.08cad61b3f34.png",
+    "path": "/share/en-case-21.f22aa8701d95.png",
     "alt": "Reports arrive out of order · What is your diagnosis?"
   },
   "en-case-22": {
-    "path": "/share/en-case-22.918c4b0ad67c.png",
+    "path": "/share/en-case-22.872ea0428108.png",
     "alt": "A block of records vanishes · What is your diagnosis?"
   },
   "en-case-23": {
-    "path": "/share/en-case-23.c142e1ccbd0d.png",
+    "path": "/share/en-case-23.7776ac606a0d.png",
     "alt": "Suspect records disagree · What is your diagnosis?"
   },
   "en-case-24": {
-    "path": "/share/en-case-24.2db4837964d0.png",
+    "path": "/share/en-case-24.b0317789fc9a.png",
     "alt": "Evidence arrives corrupted · What is your diagnosis?"
   },
   "en-case-25": {
-    "path": "/share/en-case-25.d15b4ff697bc.png",
+    "path": "/share/en-case-25.0cfd0418315f.png",
     "alt": "Evidence storage balloons · What is your diagnosis?"
   },
   "en-case-26": {
-    "path": "/share/en-case-26.ac79fd42289f.png",
+    "path": "/share/en-case-26.41cc1e089562.png",
     "alt": "Requests time out citywide · What is your diagnosis?"
   },
   "en-case-27": {
-    "path": "/share/en-case-27.8517730ed3db.png",
+    "path": "/share/en-case-27.4803f386bd3b.png",
     "alt": "One failure floods the system · What is your diagnosis?"
   },
   "en-case-28": {
-    "path": "/share/en-case-28.904ab713cfdd.png",
+    "path": "/share/en-case-28.7c7b8cc95c20.png",
     "alt": "Dispatch goes dark · What is your diagnosis?"
   },
   "en-case-29": {
-    "path": "/share/en-case-29.311714974680.png",
+    "path": "/share/en-case-29.300b14917bf2.png",
     "alt": "Server can’t be reached · What is your diagnosis?"
   },
   "en-case-30": {
-    "path": "/share/en-case-30.61fcadddeb28.png",
+    "path": "/share/en-case-30.4b0d2ed23c29.png",
     "alt": "Two services stop responding · What is your diagnosis?"
   },
   "en-case-31": {
-    "path": "/share/en-case-31.70001b2cb04c.png",
+    "path": "/share/en-case-31.b60641361262.png",
     "alt": "Crime statistics change mid-count · What is your diagnosis?"
   },
   "en-case-32": {
-    "path": "/share/en-case-32.98191312298b.png",
+    "path": "/share/en-case-32.50fda9e00556.png",
     "alt": "Booking stalls halfway · What is your diagnosis?"
   },
   "en-case-33": {
-    "path": "/share/en-case-33.69271ea81c44.png",
+    "path": "/share/en-case-33.f7ac4157e673.png",
     "alt": "One integration floods the system · What is your diagnosis?"
   },
   "pt-br-home": {
-    "path": "/share/pt-br-home.73e49a2cf887.png",
+    "path": "/share/pt-br-home.b4fc4069c52e.png",
     "alt": "Investigue uma falha no sistema · 33 casos de sistemas distribuídos"
   },
   "pt-br-chaos": {
-    "path": "/share/pt-br-chaos.1240a0292afd.png",
+    "path": "/share/pt-br-chaos.4c786db6f000.png",
     "alt": "Simulador de caos · Provoque falhas e teste a recuperação"
   },
   "pt-br-cheatsheet": {
-    "path": "/share/pt-br-cheatsheet.558bc266a2de.png",
+    "path": "/share/pt-br-cheatsheet.073934403cbd.png",
     "alt": "Guia de design de sistemas · Prepare-se para sua entrevista"
   },
   "pt-br-daily": {
-    "path": "/share/pt-br-daily.c3a32dbbd6fe.png",
+    "path": "/share/pt-br-daily.019a0653bd81.png",
     "alt": "Desafio diário · Um caso por dia. Qual é o seu diagnóstico?"
   },
   "pt-br-notebook": {
-    "path": "/share/pt-br-notebook.32bc6233ff9e.png",
+    "path": "/share/pt-br-notebook.c51a39f4ff53.png",
     "alt": "Caderno do detetive · Revise conceitos de sistemas"
   },
   "pt-br-case-01": {
-    "path": "/share/pt-br-case-01.75b47db6ca82.png",
+    "path": "/share/pt-br-case-01.236f5780db49.png",
     "alt": "Registros indisponíveis · Qual é o seu diagnóstico?"
   },
   "pt-br-case-02": {
-    "path": "/share/pt-br-case-02.03e730f65ed7.png",
+    "path": "/share/pt-br-case-02.a685b2229753.png",
     "alt": "Mandado cancelado em uso · Qual é o seu diagnóstico?"
   },
   "pt-br-case-03": {
-    "path": "/share/pt-br-case-03.3b97f1b3498f.png",
+    "path": "/share/pt-br-case-03.c7116eb2234f.png",
     "alt": "Fotos desaparecem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-04": {
-    "path": "/share/pt-br-case-04.213436d3f794.png",
+    "path": "/share/pt-br-case-04.ab6deaa9f3b0.png",
     "alt": "Delegacias discordam · Qual é o seu diagnóstico?"
   },
   "pt-br-case-05": {
-    "path": "/share/pt-br-case-05.2277e6c2ed56.png",
+    "path": "/share/pt-br-case-05.8bc0de018e3f.png",
     "alt": "Sala de provas não tranca · Qual é o seu diagnóstico?"
   },
   "pt-br-case-06": {
-    "path": "/share/pt-br-case-06.221d3f8ef445.png",
+    "path": "/share/pt-br-case-06.552a968af8d3.png",
     "alt": "Ordens conflitantes · Qual é o seu diagnóstico?"
   },
   "pt-br-case-07": {
-    "path": "/share/pt-br-case-07.2341988efaff.png",
+    "path": "/share/pt-br-case-07.7418b7eb47bb.png",
     "alt": "Horários impossíveis · Qual é o seu diagnóstico?"
   },
   "pt-br-case-08": {
-    "path": "/share/pt-br-case-08.2654076a241d.png",
+    "path": "/share/pt-br-case-08.98484ea6b591.png",
     "alt": "Laudos contraditórios · Qual é o seu diagnóstico?"
   },
   "pt-br-case-09": {
-    "path": "/share/pt-br-case-09.925eeb46f239.png",
+    "path": "/share/pt-br-case-09.5257fcfab363.png",
     "alt": "Chamadas de emergência travam · Qual é o seu diagnóstico?"
   },
   "pt-br-case-10": {
-    "path": "/share/pt-br-case-10.54cbf2f498db.png",
+    "path": "/share/pt-br-case-10.d44ff4c055fd.png",
     "alt": "Banco de dados sobrecarregado · Qual é o seu diagnóstico?"
   },
   "pt-br-case-11": {
-    "path": "/share/pt-br-case-11.53f609a58027.png",
+    "path": "/share/pt-br-case-11.66a0f385ae11.png",
     "alt": "Uma partição trava · Qual é o seu diagnóstico?"
   },
   "pt-br-case-12": {
-    "path": "/share/pt-br-case-12.4842a3f154ba.png",
+    "path": "/share/pt-br-case-12.244b90a1d45b.png",
     "alt": "Análises ficam lentas · Qual é o seu diagnóstico?"
   },
   "pt-br-case-13": {
-    "path": "/share/pt-br-case-13.c565fb8ec26f.png",
+    "path": "/share/pt-br-case-13.807e55d4d564.png",
     "alt": "Sessões desaparecem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-14": {
-    "path": "/share/pt-br-case-14.66185300f572.png",
+    "path": "/share/pt-br-case-14.b8b94b9d715a.png",
     "alt": "Registro apagado reaparece · Qual é o seu diagnóstico?"
   },
   "pt-br-case-15": {
-    "path": "/share/pt-br-case-15.6d001297a1dc.png",
+    "path": "/share/pt-br-case-15.37c1a5c8b543.png",
     "alt": "Pico de tráfego no banco · Qual é o seu diagnóstico?"
   },
   "pt-br-case-16": {
-    "path": "/share/pt-br-case-16.065e0752bb86.png",
+    "path": "/share/pt-br-case-16.00176ec41a78.png",
     "alt": "Requisições se acumulam · Qual é o seu diagnóstico?"
   },
   "pt-br-case-17": {
-    "path": "/share/pt-br-case-17.16da82af4033.png",
+    "path": "/share/pt-br-case-17.86a2f1b30485.png",
     "alt": "Lista antiga continua no ar · Qual é o seu diagnóstico?"
   },
   "pt-br-case-18": {
-    "path": "/share/pt-br-case-18.37a8f5e7fe0c.png",
+    "path": "/share/pt-br-case-18.27019ee84093.png",
     "alt": "Chamadas de despacho somem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-19": {
-    "path": "/share/pt-br-case-19.14fa3c5e16c6.png",
+    "path": "/share/pt-br-case-19.1853eb91e268.png",
     "alt": "Mandado processado duas vezes · Qual é o seu diagnóstico?"
   },
   "pt-br-case-20": {
-    "path": "/share/pt-br-case-20.3b21ba273001.png",
+    "path": "/share/pt-br-case-20.0dfd4b036a41.png",
     "alt": "Fila de despacho cresce · Qual é o seu diagnóstico?"
   },
   "pt-br-case-21": {
-    "path": "/share/pt-br-case-21.fc65e9996c14.png",
+    "path": "/share/pt-br-case-21.23f0d6efeec0.png",
     "alt": "Relatórios chegam fora de ordem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-22": {
-    "path": "/share/pt-br-case-22.35d741335a7c.png",
+    "path": "/share/pt-br-case-22.fc2c4a9f1790.png",
     "alt": "Grupo de registros desaparece · Qual é o seu diagnóstico?"
   },
   "pt-br-case-23": {
-    "path": "/share/pt-br-case-23.c0e5a938c9a9.png",
+    "path": "/share/pt-br-case-23.67f70bab54d7.png",
     "alt": "Registros de suspeito divergem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-24": {
-    "path": "/share/pt-br-case-24.729cb2bb07e1.png",
+    "path": "/share/pt-br-case-24.7d830970dd4c.png",
     "alt": "Evidência chega corrompida · Qual é o seu diagnóstico?"
   },
   "pt-br-case-25": {
-    "path": "/share/pt-br-case-25.5048e8977fa2.png",
+    "path": "/share/pt-br-case-25.877f5cf78d79.png",
     "alt": "Armazenamento de provas dispara · Qual é o seu diagnóstico?"
   },
   "pt-br-case-26": {
-    "path": "/share/pt-br-case-26.f2b0cf62131f.png",
+    "path": "/share/pt-br-case-26.403377891d0d.png",
     "alt": "Requisições expiram em toda a cidade · Qual é o seu diagnóstico?"
   },
   "pt-br-case-27": {
-    "path": "/share/pt-br-case-27.b3a19e397aaa.png",
+    "path": "/share/pt-br-case-27.070fa14edaac.png",
     "alt": "Uma falha inunda o sistema · Qual é o seu diagnóstico?"
   },
   "pt-br-case-28": {
-    "path": "/share/pt-br-case-28.e0f51f7e367d.png",
+    "path": "/share/pt-br-case-28.0b5766fd699a.png",
     "alt": "Central de despacho sai do ar · Qual é o seu diagnóstico?"
   },
   "pt-br-case-29": {
-    "path": "/share/pt-br-case-29.50ebc186caa9.png",
+    "path": "/share/pt-br-case-29.817640c9247c.png",
     "alt": "Servidor inacessível · Qual é o seu diagnóstico?"
   },
   "pt-br-case-30": {
-    "path": "/share/pt-br-case-30.616cebc99b5d.png",
+    "path": "/share/pt-br-case-30.b41bce930e73.png",
     "alt": "Dois serviços param de responder · Qual é o seu diagnóstico?"
   },
   "pt-br-case-31": {
-    "path": "/share/pt-br-case-31.20aa97789c1f.png",
+    "path": "/share/pt-br-case-31.5c808b34a1be.png",
     "alt": "Estatísticas mudam durante a contagem · Qual é o seu diagnóstico?"
   },
   "pt-br-case-32": {
-    "path": "/share/pt-br-case-32.912c0a09018d.png",
+    "path": "/share/pt-br-case-32.9edd4bcc757c.png",
     "alt": "Registro de prisão fica incompleto · Qual é o seu diagnóstico?"
   },
   "pt-br-case-33": {
-    "path": "/share/pt-br-case-33.ae81703123a3.png",
+    "path": "/share/pt-br-case-33.4c0726ecb36e.png",
     "alt": "Uma integração sobrecarrega o sistema · Qual é o seu diagnóstico?"
   }
 }

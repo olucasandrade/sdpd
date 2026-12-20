@@ -8,6 +8,11 @@ const template = readFileSync('dist/index.html', 'utf8').replace(
   '<noscript><style>#root [style*="opacity:0"]{opacity:1!important;transform:none!important}</style></noscript>',
 );
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const previewUrl = process.env.CF_PAGES_URL;
+const imageOrigin = process.env.CF_PAGES_BRANCH !== 'main'
+  && /^https:\/\/[a-z0-9-]+\.sdpd\.pages\.dev$/.test(previewUrl ?? '')
+  ? previewUrl
+  : origin;
 const urls = [];
 
 for (const locale of locales) {
@@ -43,7 +48,7 @@ for (const locale of locales) {
       : 'Investigate distributed-systems failures in SDPD.');
     const html = template
       .replace(/<!-- share-card:start -->[\s\S]*?<!-- share-card:end -->/,
-        () => shareCard(`${language}-${key}`, origin, escape))
+        () => shareCard(`${language}-${key}`, imageOrigin, escape))
       .replace('<meta property="og:type"', `<meta property="og:locale" content="${locale === 'pt-BR' ? 'pt_BR' : 'en_US'}">
     <meta property="og:type"`)
       .replace('<html lang="en">', `<html lang="${locale}">`)

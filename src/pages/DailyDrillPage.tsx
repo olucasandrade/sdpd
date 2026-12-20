@@ -10,6 +10,7 @@ import { DiagnosisPanel } from '../components/game/DiagnosisPanel';
 import { NodeInspector } from '../components/game/NodeInspector';
 import { Button } from '../components/common/Button';
 import { msUntilNextUtcMidnight } from '../data/dailyDrill';
+import { localizedPath } from '../publicRoutes';
 import { buildShareText, copyToClipboard } from '../utils/drillShare';
 import type { DiagramNode } from '../types/case';
 
@@ -47,7 +48,7 @@ function StarRow({ count }: { count: number }) {
 
 export function DailyDrillPage() {
   const navigate = useNavigate();
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const { toggleGuide, guideOpen } = useGameState();
   const drill = useDailyDrill();
   const { caseData, loading } = useCase(drill.caseId);
@@ -88,7 +89,7 @@ export function DailyDrillPage() {
       fixStars: entry.fixStars,
       seconds: entry.seconds,
       streak: drill.drillState.streak,
-      url: `${window.location.origin}/daily`,
+      url: `${window.location.origin}${localizedPath('/daily', locale)}`,
     });
     const ok = await copyToClipboard(text);
     setShareStatus(ok ? 'copied' : 'failed');

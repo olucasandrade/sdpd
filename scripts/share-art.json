@@ -1,0 +1,460 @@
+{
+  "name": "SYSTEMS DESIGN POLICE DEPT.",
+  "domain": "sdpd.live",
+  "colors": [
+    "#111217",
+    "#292824",
+    "#ffc641",
+    "#fff8e6"
+  ],
+  "manifest": "scripts/share-cards.json",
+  "public": "public",
+  "cards": {
+    "en-home": {
+      "title": "Investigate a system outage",
+      "detail": "33 distributed-systems cases",
+      "mark": "badge"
+    },
+    "en-chaos": {
+      "title": "Chaos simulator",
+      "detail": "Inject faults and test recovery",
+      "mark": "network"
+    },
+    "en-cheatsheet": {
+      "title": "System design cheat sheet",
+      "detail": "Practice for your interview",
+      "mark": "checklist"
+    },
+    "en-daily": {
+      "title": "Daily Drill",
+      "detail": "One case a day. What is your diagnosis?",
+      "mark": "badge"
+    },
+    "en-notebook": {
+      "title": "Detective’s Notebook",
+      "detail": "Review system design concepts",
+      "mark": "document"
+    },
+    "en-case-01": {
+      "title": "Records offline",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 01"
+    },
+    "en-case-02": {
+      "title": "Dismissed warrant used",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 02"
+    },
+    "en-case-03": {
+      "title": "Photos disappear",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 03"
+    },
+    "en-case-04": {
+      "title": "Precincts disagree",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 04"
+    },
+    "en-case-05": {
+      "title": "Evidence room won’t lock",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 05"
+    },
+    "en-case-06": {
+      "title": "Conflicting assignments",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 06"
+    },
+    "en-case-07": {
+      "title": "Impossible timestamps",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 07"
+    },
+    "en-case-08": {
+      "title": "Conflicting forensic reports",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 08"
+    },
+    "en-case-09": {
+      "title": "Emergency calls stall",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 09"
+    },
+    "en-case-10": {
+      "title": "Database overwhelmed",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 10"
+    },
+    "en-case-11": {
+      "title": "One data partition stalls",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 11"
+    },
+    "en-case-12": {
+      "title": "Analytics slows down",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 12"
+    },
+    "en-case-13": {
+      "title": "Officer sessions vanish",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 13"
+    },
+    "en-case-14": {
+      "title": "Deleted record reappears",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 14"
+    },
+    "en-case-15": {
+      "title": "Database traffic spikes",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 15"
+    },
+    "en-case-16": {
+      "title": "Requests pile up",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 16"
+    },
+    "en-case-17": {
+      "title": "Old wanted list remains",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 17"
+    },
+    "en-case-18": {
+      "title": "Dispatch calls go missing",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 18"
+    },
+    "en-case-19": {
+      "title": "Warrant processed twice",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 19"
+    },
+    "en-case-20": {
+      "title": "Dispatch backlog grows",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 20"
+    },
+    "en-case-21": {
+      "title": "Reports arrive out of order",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 21"
+    },
+    "en-case-22": {
+      "title": "A block of records vanishes",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 22"
+    },
+    "en-case-23": {
+      "title": "Suspect records disagree",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 23"
+    },
+    "en-case-24": {
+      "title": "Evidence arrives corrupted",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 24"
+    },
+    "en-case-25": {
+      "title": "Evidence storage balloons",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 25"
+    },
+    "en-case-26": {
+      "title": "Requests time out citywide",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 26"
+    },
+    "en-case-27": {
+      "title": "One failure floods the system",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 27"
+    },
+    "en-case-28": {
+      "title": "Dispatch goes dark",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 28"
+    },
+    "en-case-29": {
+      "title": "Server can’t be reached",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 29"
+    },
+    "en-case-30": {
+      "title": "Two services stop responding",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 30"
+    },
+    "en-case-31": {
+      "title": "Crime statistics change mid-count",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 31"
+    },
+    "en-case-32": {
+      "title": "Booking stalls halfway",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 32"
+    },
+    "en-case-33": {
+      "title": "One integration floods the system",
+      "detail": "What is your diagnosis?",
+      "mark": "badge",
+      "label": "SDPD  /  CASE 33"
+    },
+    "pt-br-home": {
+      "title": "Investigue uma falha no sistema",
+      "detail": "33 casos de sistemas distribuídos",
+      "mark": "badge"
+    },
+    "pt-br-chaos": {
+      "title": "Simulador de caos",
+      "detail": "Provoque falhas e teste a recuperação",
+      "mark": "network"
+    },
+    "pt-br-cheatsheet": {
+      "title": "Guia de design de sistemas",
+      "detail": "Prepare-se para sua entrevista",
+      "mark": "checklist"
+    },
+    "pt-br-daily": {
+      "title": "Desafio diário",
+      "detail": "Um caso por dia. Qual é o seu diagnóstico?",
+      "mark": "badge"
+    },
+    "pt-br-notebook": {
+      "title": "Caderno do detetive",
+      "detail": "Revise conceitos de sistemas",
+      "mark": "document"
+    },
+    "pt-br-case-01": {
+      "title": "Registros indisponíveis",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 01"
+    },
+    "pt-br-case-02": {
+      "title": "Mandado cancelado em uso",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 02"
+    },
+    "pt-br-case-03": {
+      "title": "Fotos desaparecem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 03"
+    },
+    "pt-br-case-04": {
+      "title": "Delegacias discordam",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 04"
+    },
+    "pt-br-case-05": {
+      "title": "Sala de provas não tranca",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 05"
+    },
+    "pt-br-case-06": {
+      "title": "Ordens conflitantes",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 06"
+    },
+    "pt-br-case-07": {
+      "title": "Horários impossíveis",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 07"
+    },
+    "pt-br-case-08": {
+      "title": "Laudos contraditórios",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 08"
+    },
+    "pt-br-case-09": {
+      "title": "Chamadas de emergência travam",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 09"
+    },
+    "pt-br-case-10": {
+      "title": "Banco de dados sobrecarregado",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 10"
+    },
+    "pt-br-case-11": {
+      "title": "Uma partição trava",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 11"
+    },
+    "pt-br-case-12": {
+      "title": "Análises ficam lentas",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 12"
+    },
+    "pt-br-case-13": {
+      "title": "Sessões desaparecem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 13"
+    },
+    "pt-br-case-14": {
+      "title": "Registro apagado reaparece",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 14"
+    },
+    "pt-br-case-15": {
+      "title": "Pico de tráfego no banco",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 15"
+    },
+    "pt-br-case-16": {
+      "title": "Requisições se acumulam",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 16"
+    },
+    "pt-br-case-17": {
+      "title": "Lista antiga continua no ar",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 17"
+    },
+    "pt-br-case-18": {
+      "title": "Chamadas de despacho somem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 18"
+    },
+    "pt-br-case-19": {
+      "title": "Mandado processado duas vezes",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 19"
+    },
+    "pt-br-case-20": {
+      "title": "Fila de despacho cresce",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 20"
+    },
+    "pt-br-case-21": {
+      "title": "Relatórios chegam fora de ordem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 21"
+    },
+    "pt-br-case-22": {
+      "title": "Grupo de registros desaparece",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 22"
+    },
+    "pt-br-case-23": {
+      "title": "Registros de suspeito divergem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 23"
+    },
+    "pt-br-case-24": {
+      "title": "Evidência chega corrompida",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 24"
+    },
+    "pt-br-case-25": {
+      "title": "Armazenamento de provas dispara",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 25"
+    },
+    "pt-br-case-26": {
+      "title": "Requisições expiram em toda a cidade",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 26"
+    },
+    "pt-br-case-27": {
+      "title": "Uma falha inunda o sistema",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 27"
+    },
+    "pt-br-case-28": {
+      "title": "Central de despacho sai do ar",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 28"
+    },
+    "pt-br-case-29": {
+      "title": "Servidor inacessível",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 29"
+    },
+    "pt-br-case-30": {
+      "title": "Dois serviços param de responder",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 30"
+    },
+    "pt-br-case-31": {
+      "title": "Estatísticas mudam durante a contagem",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 31"
+    },
+    "pt-br-case-32": {
+      "title": "Registro de prisão fica incompleto",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 32"
+    },
+    "pt-br-case-33": {
+      "title": "Uma integração sobrecarrega o sistema",
+      "detail": "Qual é o seu diagnóstico?",
+      "mark": "badge",
+      "label": "SDPD  /  CASO 33"
+    }
+  }
+}

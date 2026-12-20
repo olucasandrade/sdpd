@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { useCase, useConcepts } from '../hooks/useCase';
 import { useTranslation } from '../i18n';
 import { useDailyDrill } from '../hooks/useDailyDrill';
@@ -10,6 +10,7 @@ import { DiagnosisPanel } from '../components/game/DiagnosisPanel';
 import { NodeInspector } from '../components/game/NodeInspector';
 import { Button } from '../components/common/Button';
 import { msUntilNextUtcMidnight } from '../data/dailyDrill';
+import { localeFromPath, localizedPath } from '../publicRoutes';
 import { buildShareText, copyToClipboard } from '../utils/drillShare';
 import type { DiagramNode } from '../types/case';
 
@@ -47,6 +48,7 @@ function StarRow({ count }: { count: number }) {
 
 export function DailyDrillPage() {
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const { t } = useTranslation();
   const { toggleGuide, guideOpen } = useGameState();
   const drill = useDailyDrill();
@@ -88,7 +90,7 @@ export function DailyDrillPage() {
       fixStars: entry.fixStars,
       seconds: entry.seconds,
       streak: drill.drillState.streak,
-      url: `${window.location.origin}/daily`,
+      url: `${window.location.origin}${localizedPath('/daily', localeFromPath(pathname))}`,
     });
     const ok = await copyToClipboard(text);
     setShareStatus(ok ? 'copied' : 'failed');

@@ -1,3 +1,4 @@
+import { shareCard } from './share-card.mjs';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { locales, localizedPath, origin, routesFor, renderPublicPage } from '../dist-ssr/renderPublicPage.js';
@@ -32,11 +33,23 @@ for (const locale of locales) {
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     })}</script>` : '';
+    const language = locale === 'pt-BR' ? 'pt-br' : 'en';
+    const key = page.path.split('/').pop() || 'home';
+    const title = page.path.startsWith('/case/')
+      ? `SDPD · ${locale === 'pt-BR' ? 'Caso' : 'Case'} ${key.slice(5)}`
+      : page.title;
+    const socialDescription = page.description || (locale === 'pt-BR'
+      ? 'Investigue falhas de sistemas distribuídos no SDPD.'
+      : 'Investigate distributed-systems failures in SDPD.');
     const html = template
+      .replace(/<!-- share-card:start -->[\s\S]*?<!-- share-card:end -->/,
+        () => shareCard(`${language}-${key}`, origin, escape))
+      .replace('<meta property="og:type"', `<meta property="og:locale" content="${locale === 'pt-BR' ? 'pt_BR' : 'en_US'}">
+    <meta property="og:type"`)
       .replace('<html lang="en">', `<html lang="${locale}">`)
       .replace(/<title>[\s\S]*?<\/title>/, `<title>${escape(page.title)}</title>`)
       .replace(/(name="(?:description|twitter:description|twitter:title)"|property="og:(?:title|description|url)") content="[^"]*"/g,
-        (_, attr) => `${attr} content="${escape(attr.includes('description') ? page.description : attr.includes('url') ? url : page.title)}"`)
+        (_, attr) => `${attr} content="${escape(attr.includes('description') ? (attr === 'name="description"' ? page.description : socialDescription) : attr.includes('url') ? url : title)}"`)
       .replace(/<link rel="canonical" href="[^"]*"\s*\/>/, `<link rel="canonical" href="${url}">\n    ${alternate}\n    ${schema}\n    ${page.indexable ? '<meta name="robots" content="index,follow">' : ''}`)
       .replace('<div id="root"></div>', () => `<div id="root">${page.indexable ? renderPublicPage(page.path, locale, incident) : ''}</div>`);
 
